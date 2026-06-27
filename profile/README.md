@@ -103,10 +103,3 @@ Core domains include:
 - Treat documentation, QA, and local setup as part of the engineering process
 - Improve the platform step by step toward production readiness
 
-## Current Status
-
-Gadget Room is under active development.
-
-The current focus is on stabilizing the core e-commerce flow, improving backend production readiness, connecting frontend features with the API, polishing user and admin workflows, strengthening tests, and preparing the project for a clean public release.
-
-The latest backend development is maintained on the `develop` branch, while the frontend development is maintained on the `dev` branch.
